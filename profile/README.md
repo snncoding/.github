@@ -1,6 +1,6 @@
 # Hi, I'm Sinan 👋
 
-Senior Software Engineer specializing in Java, Spring Boot, Payment Integrations and Retail Platforms.
+Software Engineer specializing in Java, Spring Boot, Payment Integrations and Retail Platforms.
 
 💳 Built payment solutions including card, gift card and voucher integrations.
 
